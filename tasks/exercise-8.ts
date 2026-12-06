@@ -53,12 +53,10 @@ const users: User[] = [
     { type: 'user', name: 'Kate Müller', age: 23, occupation: 'Astronaut' }
 ];
 
-// РЕШЕНИЕ: Универсальный тип для всех ответов API
 export type ApiResponse<T> = 
     | { status: 'success'; data: T } 
     | { status: 'error'; error: string };
 
-// Теперь используем ApiResponse вместо конкретных типов
 export function requestAdmins(callback: (response: ApiResponse<Admin[]>) => void) {
     callback({
         status: 'success',
