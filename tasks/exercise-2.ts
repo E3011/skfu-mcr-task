@@ -30,9 +30,9 @@ interface Admin {
     role: string;
 }
 
-export type Person = User | Admin;
+export type Person = unknown;
 
-export const persons: Person[] /* <- Person[] */ = [
+export const persons: User[] /* <- Person[] */ = [
     {
         name: 'Max Mustermann',
         age: 25,
@@ -55,7 +55,7 @@ export const persons: Person[] /* <- Person[] */ = [
     }
 ];
 
-export function logPerson(user: Person) {
+export function logPerson(user: User) {
     console.log(` - ${user.name}, ${user.age}`);
 }
 
