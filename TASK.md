@@ -26,6 +26,7 @@ student/EXPO-02: Add gestures => Add a pan gesture
 student/EXPO-03: Take a screenshot => Install libraries
 student/EXPO-03: Take a screenshot => Prompt for permissions
 student/EXPO-03: Take a screenshot => Capture a screenshot and save it
+student/EXPO-03: Take a screenshot => Save the screenshot on the web
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
