@@ -20,6 +20,8 @@ student/EXPO-02: Create a modal => Create an emoji picker with a bottom sheet
 student/EXPO-02: Create a modal => Display a list of emoji
 student/EXPO-02: Create a modal => Display the selected emoji
 student/EXPO-02: Add gestures => Add GestureHandlerRootView & Use animated components
+student/EXPO-02: Add gestures => Add a tap gesture
+
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
