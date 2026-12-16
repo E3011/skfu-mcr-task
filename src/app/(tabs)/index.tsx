@@ -6,7 +6,23 @@ import ImageViewer from '@/app/components/image-viewer';
 
 const PlaceholderImage = require('@/assets/images/background-image.png');
 
+import * as ImagePicker from 'expo-image-picker';
+
 export default function Index() {
+  const pickImageAsync = async () => {
+    const result = await ImagePicker.launchImageLibraryAsync({
+      mediaTypes: ['images'],
+      allowsEditing: true,
+      quality: 1,
+    });
+
+    if (!result.canceled) {
+      console.log(result);
+    } else {
+      alert('You did not select any image.');
+    }
+  };
+
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.imageContainer}>
@@ -16,7 +32,7 @@ export default function Index() {
         <Button
           theme="primary"
           label="Choose a photo"
-          onPress={() => alert('You pressed a button.')}
+          onPress={pickImageAsync}
         />
         <Button label="Use this photo" onPress={() => alert('You pressed a button.')} />
       </View>
