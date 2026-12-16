@@ -1,5 +1,7 @@
 # EXPO-01
 
+nazarenkoga
+
 student/EXPO-01: Add navigation => Add a new screen to the stack
 student/EXPO-01: Add navigation => Navigate between screens
 student/EXPO-01: Add navigation => Add a not-found route
@@ -11,6 +13,8 @@ student/EXPO-01: Build a screen => Divide components into files
 student/EXPO-01: Build a screen => Create buttons using Pressable
 student/EXPO-01: Build a screen => Enhance the reusable button component
 student/EXPO-01: Build a screen => Use native buttons with Expo UI
+
+student/EXPO-02: Use an image picker
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
