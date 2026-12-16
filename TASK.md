@@ -21,6 +21,7 @@ student/EXPO-02: Create a modal => Display a list of emoji
 student/EXPO-02: Create a modal => Display the selected emoji
 student/EXPO-02: Add gestures => Add GestureHandlerRootView & Use animated components
 student/EXPO-02: Add gestures => Add a tap gesture
+student/EXPO-02: Add gestures => Add a pan gesture
 
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
