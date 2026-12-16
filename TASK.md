@@ -3,6 +3,7 @@
 student/EXPO-01: Add navigation => Add a new screen to the stack
 student/EXPO-01: Add navigation => Navigate between screens
 student/EXPO-01: Add navigation => Add a not-found route
+student/EXPO-01: Add navigation => Add a bottom tab navigator
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
