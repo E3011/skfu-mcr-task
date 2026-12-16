@@ -10,6 +10,7 @@ student/EXPO-01: Build a screen => Display the image
 student/EXPO-01: Build a screen => Divide components into files
 student/EXPO-01: Build a screen => Create buttons using Pressable
 student/EXPO-01: Build a screen => Enhance the reusable button component
+student/EXPO-01: Build a screen => Use native buttons with Expo UI
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое

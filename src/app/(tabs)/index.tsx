@@ -1,7 +1,7 @@
 import { Platform, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import Button from '@/app/components/buttons';
+import Button from '@/app/components/button';
 import ImageViewer from '@/app/components/image-viewer';
 
 const PlaceholderImage = require('@/assets/images/background-image.png');
