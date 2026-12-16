@@ -1,6 +1,7 @@
 # EXPO-01
 
 student/EXPO-01: Add navigation => Add a new screen to the stack
+student/EXPO-01: Add navigation => Navigate between screens
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
