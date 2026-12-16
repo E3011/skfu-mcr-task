@@ -18,7 +18,7 @@ const styles = StyleSheet.create({
   small: {
     fontSize: 14,
     lineHeight: 20,
-    fontWeight: 500,
+    fontWeight: 800,
   },
   smallBold: {
     fontSize: 14,
@@ -31,9 +31,9 @@ const styles = StyleSheet.create({
     fontWeight: 500,
   },
   title: {
-    fontSize: 48,
-    fontWeight: 600,
-    lineHeight: 52,
+    fontSize: 32,
+    fontWeight: 900,
+    lineHeight: 35,
   },
   subtitle: {
     fontSize: 32,
