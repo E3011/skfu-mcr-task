@@ -17,6 +17,7 @@ student/EXPO-01: Build a screen => Use native buttons with Expo UI
 student/EXPO-02: Add image picker => Use the selected image
 student/EXPO-02: Create a modal => Declare a state variable to show buttons & Add buttons
 student/EXPO-02: Create a modal => Create an emoji picker with a bottom sheet
+student/EXPO-02: Create a modal => Display a list of emoji
 
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
