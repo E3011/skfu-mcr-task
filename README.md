@@ -1,197 +1,56 @@
-# skfu-mcr-task
+# Welcome to your Expo app 👋
 
-Учебный репозиторий с заданиями. Здесь описано, как сделать форк, настроить окружение и получать обновления заданий от преподавателя.
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Требования
+## Get started
 
-- [Git](https://git-scm.com/)
-- Аккаунт GitHub
-
-## Настройка SSH-ключа (рекомендуется)
-
-Если при работе с GitHub возникают проблемы с токеном, используйте SSH-ключ — он настраивается один раз и не требует ввода пароля/токена при каждом пуше.
-
-### 1. Сгенерировать ключ
-
-```bash
-ssh-keygen -t ed25519 -C "ваша_почта@example.com"
-```
-
-На все вопросы можно нажать **Enter** (ключ сохранится в `~/.ssh/id_ed25519`, пароль можно оставить пустым).
-
-### 2. Добавить ключ в ssh-agent
-
-```bash
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519
-```
-
-### 3. Скопировать публичный ключ
-
-```bash
-cat ~/.ssh/id_ed25519.pub
-```
-
-Скопируйте весь вывод (строка начинается с `ssh-ed25519`).
-
-### 4. Добавить ключ в GitHub
-
-Откройте **GitHub → Settings → SSH and GPG keys → New SSH key**, вставьте скопированный ключ в поле **Key** и сохраните.
-
-### 5. Проверить подключение
-
-```bash
-ssh -T git@github.com
-```
-
-При первом подключении подтвердите отпечаток (`yes`). Успешный результат — сообщение вида `Hi {ВАШ_ЛОГИН}! You've successfully authenticated...`
-
-### 6. Переключить ремоуты на SSH
-
-```bash
-git remote set-url origin git@github.com:{ВАШ_ЛОГИН}/skfu-mcr-task.git
-git remote set-url upstream git@github.com:MisaSup/skfu-mcr-task.git
-```
-
-Проверка:
-
-```bash
-git remote -v
-```
-
-> После настройки SSH клонируйте форк по SSH-адресу:
->
-> ```bash
-> git clone git@github.com:{ВАШ_ЛОГИН}/skfu-mcr-task.git
-> ```
->
-> Если SSH по каким-то причинам недоступен, можно продолжить работать по HTTPS, но тогда для пуша понадобится [токен доступа](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
-
-## Как начать работу
-
-### 1. Сделать форк репозитория
-
-Откройте <https://github.com/MisaSup/skfu-mcr-task> и нажмите **Fork**.
-
-У вас появится собственная копия репозитория — это `origin` (ваш форк).
-
-### 2. Клонировать свой форк
-
-```bash
-git clone https://github.com/{ВАШ_ЛОГИН}/skfu-mcr-task.git
-
-ИЛИ по ssh
-git clone git@github.com:{ВАШ_ЛОГИН}/skfu-mcr-task.git
-
-cd skfu-mcr-task
-```
-
-### 3. Добавить репозиторий преподавателя как `upstream`
-
-Это нужно, чтобы получать обновления заданий. `origin` — ваш форк, `upstream` — репозиторий преподавателя.
-
-```bash
-git remote add upstream https://github.com/MisaSup/skfu-mcr-task.git
-```
-
-Проверка, что ремоуты настроены правильно:
-
-```bash
-git remote -v
-```
-
-Ожидаемый результат:
-
-```
-origin    https://github.com/{ВАШ_ЛОГИН}/skfu-mcr-task.git (fetch)
-origin    https://github.com/{ВАШ_ЛОГИН}/skfu-mcr-task.git (push)
-upstream  https://github.com/MisaSup/skfu-mcr-task.git (fetch)
-upstream  https://github.com/MisaSup/skfu-mcr-task.git (push)
-```
-
-## Как получать обновления от преподавателя
-
-Когда преподаватель добавляет или меняет задания, в `upstream` появляются новые коммиты. Порядок действий:
-
-### 1. Забрать изменения из `upstream`
-
-```bash
-git fetch upstream
-```
-
-### 2. Перейти на ветку с нужным заданием
-
-Например, для первого задания:
-
-```bash
-git switch task/01
-```
-
-> Если ветки ещё нет локально, создайте её из `upstream`:
->
-> ```bash
-> git switch -c task/01 upstream/task/01
-> ```
-
-### 3. Влить обновления в свою ветку
-
-```bash
-git merge upstream/task/01
-```
-
-Готово — задание обновлено. Повторяйте эти три шага перед началом работы над каждым заданием или когда преподаватель сообщит об изменениях.
-
-## Как выполнять задание
-
-Порядок работы над заданием описан в файле [TASK.md](TASK.md). Кратко:
-
-1. Перейдите на ветку с заданием и обновите её (см. выше).
-2. Создайте свою ветку от неё:
+1. Install dependencies
 
    ```bash
-   git switch -c student/{НАЗВАНИЕ ТАСКА}-{ВАША ФАМИЛИЯ ИО}
-
-   Например: 
-   git switch -c student/JS-01-gorelovma
+   npm install
    ```
 
-3. Ведите работу осмысленными коммитами:
+2. Start the app
 
    ```bash
-   student/01: your commit message
+   npx expo start
    ```
 
-> Для каждого нового задания используйте свою ветку: `student/{ЗАДАНИЕ}-{ФАМИЛИЯ ИО}`
+In the output, you'll find options to open the app in a
 
-## Полезные команды
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-Проверить состояние и историю:
+You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+
+## Get a fresh project
+
+When you're ready, run:
 
 ```bash
-git status
-git log --oneline --graph --all
+npm run reset-project
 ```
 
-Запушить свою работу в свой форк:
+This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
 
-```bash
-git push -u origin student/01-{ВАША ФАМИЛИЯ ИО}
-```
+### Other setup steps
 
-## Если возник конфликт
+- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
+- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
+- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
 
-Если при `git merge` появился конфликт:
+## Learn more
 
-1. Найдите файлы с конфликтами командой:
+To learn more about developing your project with Expo, look at the following resources:
 
-   ```bash
-   git status
-   ```
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-2. Откройте их, уберите маркеры `<<<<<<<`, `=======`, `>>>>>>>` и оставьте нужный вариант кода.
-3. Завершите слияние:
+## Join the community
 
-   ```bash
-   git add .
-   git commit
-   ```
+Join our community of developers creating universal apps.
+
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
