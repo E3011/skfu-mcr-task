@@ -1,18 +1,16 @@
+import type { ImageSource } from 'expo-image';
 import * as ImagePicker from 'expo-image-picker';
 import { useState } from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import type { ImageSource } from 'expo-image';
-
-
 import Button from '@/components/button';
 import CircleButton from '@/components/circle-button';
+import EmojiList from '@/components/emoji-list';
 import EmojiPicker from '@/components/emoji-picker';
+import EmojiSticker from '@/components/emoji-sticker';
 import IconButton from '@/components/icon-button';
 import ImageViewer from '@/components/image-viewer';
-
-import EmojiList from '@/components/emoji-list';
 
 const PlaceholderImage = require('@/assets/images/background-image.png');
 
@@ -57,6 +55,7 @@ export default function Index() {
     <SafeAreaView style={styles.container}>
       <View style={styles.imageContainer}>
         <ImageViewer imgSource={PlaceholderImage} selectedImage={selectedImage} />
+        {pickedEmoji && <EmojiSticker imageSize={40} stickerSource={pickedEmoji} />}
       </View>
       {showAppOptions ? (
         <View style={styles.footerContainer}>
