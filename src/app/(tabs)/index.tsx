@@ -13,7 +13,11 @@ export default function Index() {
         <ImageViewer imgSource={PlaceholderImage} />
       </View>
       <View style={styles.footerContainer}>
-        <Button label="Choose a photo" onPress={() => alert('You pressed a button.')} />
+        <Button
+          theme="primary"
+          label="Choose a photo"
+          onPress={() => alert('You pressed a button.')}
+        />
         <Button label="Use this photo" onPress={() => alert('You pressed a button.')} />
       </View>
     </SafeAreaView>
