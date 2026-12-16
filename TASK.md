@@ -6,6 +6,8 @@ student/EXPO-01: Add navigation => Add a not-found route
 student/EXPO-01: Add navigation => Add a bottom tab navigator
 student/EXPO-01: Add navigation => Update bottom tab navigator appearance
 student/EXPO-01: Add navigation => Update the ripple and indicator colors for Android
+student/EXPO-01: Build a screen => Display the image
+
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
