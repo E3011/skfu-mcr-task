@@ -28,6 +28,8 @@ student/EXPO-03: Take a screenshot => Prompt for permissions
 student/EXPO-03: Take a screenshot => Capture a screenshot and save it
 student/EXPO-03: Take a screenshot => Save the screenshot on the web
 student/EXPO-03: Take a screenshot => Configure the status bar
+student/EXPO-03: Take a screenshot => App icon & Splash screen
+
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
