@@ -23,7 +23,9 @@ student/EXPO-02: Add gestures => Add GestureHandlerRootView & Use animated compo
 student/EXPO-02: Add gestures => Add a tap gesture
 student/EXPO-02: Add gestures => Add a pan gesture
 
-student/EXPO-02: Take a screenshot => Install libraries
+student/EXPO-03: Take a screenshot => Install libraries
+student/EXPO-03: Take a screenshot => Prompt for permissions
+student/EXPO-03: Take a screenshot => Capture a screenshot and save it
 
 Продолжаем знакомство с **Expo**. В заданиях **EXPO-01 – EXPO-03** мы пройдём
 официальный туториал Expo и соберём приложение **StickerSmash**, которое
