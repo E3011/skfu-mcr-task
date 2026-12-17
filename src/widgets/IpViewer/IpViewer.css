@@ -5,6 +5,10 @@
   gap: 16px;
 }
 
+.ip-viewer__nospin {
+  display: none;
+}
+
 .ip-viewer__result {
   flex: 1;
   display: flex;
