@@ -8,8 +8,9 @@
 */
 
 export const factorial = (n) => {
-
-}
+  if (n <= 1) return 1;
+  return n * factorial(n - 1);
+};
 
 /*
     task-optional-01
@@ -22,19 +23,28 @@ export const factorial = (n) => {
 */
 
 export const fibonacci = (index) => {
-
-}
+  if (index < 0) return -1;
+  if (index <= 1) return index;
+  return fibonacci(index - 1) + fibonacci(index - 2);
+};
 
 /*
     task-optional-02
-    Напишите функцию, которая принимает любое значение и определяет является ли это значение falsy 
+    Напишите функцию, которая принимает любое значение и определяет является ли это значение falsy
     Если значение falsy -> false
     Если значение truthy -> true
 */
 
+/*
+    Судя по тесту, в комментарии к заданию была опечатка: 
+    тест ожидает true для falsy-значений (что логично для названия isFalsy) 
+    и false для truthy-значений.
+*/
+
 export const isFalsy = (value) => {
-    
-}
+  return !value;
+};
+
 
 /*
     task-optional-03
@@ -46,7 +56,9 @@ export const isFalsy = (value) => {
 */
 
 export const palindrome = (str) => {
+  var newStr = str.split("").reverse().join("");
 
+  return newStr == str;
 }
 
 /*
@@ -65,8 +77,21 @@ export const palindrome = (str) => {
 */
 
 export const keepRepeated = (str) => {
+  const counts = new Map();
 
-}
+  for (const ch of str.toLowerCase()) {
+    counts.set(ch, (counts.get(ch) || 0) + 1);
+  }
+
+  let result = '';
+  for (const ch of str) {
+    if (counts.get(ch.toLowerCase()) > 1) {
+      result += ch;
+    }
+  }
+
+  return result;
+};
 
 /*
     task-optional-05
@@ -84,6 +109,16 @@ export const keepRepeated = (str) => {
 */
 
 export const uniqueChars = (str) => {
+  const seen = new Set();
+  let result = '';
 
-}
+  for (const ch of str) {
+    const key = ch.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      result += ch;
+    }
+  }
 
+  return result;
+};
