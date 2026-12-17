@@ -12,12 +12,14 @@
   },
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node build.mjs",
+    "dev": "node build.mjs --watch --serve"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2"
   }
