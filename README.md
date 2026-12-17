@@ -9,4 +9,4 @@
 
 Весь код приложения пишется на **TypeScript**.
 
-![Web](./screenshots/image.png)
+<img src="./screenshots/image.png" alt="screenshots" width="600"/>
