@@ -19,23 +19,20 @@ const setupIpViewer = (root: Element) => {
     spinner.classList.remove("ip-viewer__nospin");
     result.textContent = "";
 
-    const answer = await fetch("https://api.ipify.org?format=json");
+    try {
+      const answer = await fetch("https://api.ipify.org?format=json");
+      const json = await answer.json() as IpJSON;
 
-    if(!answer.ok) {
-      result.classList.add("ip-viewer__result_error");
-      result.textContent = "Ошибка: API ещё не подключён";
+      result.classList.remove("ip-viewer__result_error");
+      result.textContent = json.ip;
 
       spinner.classList.add("ip-viewer__nospin");
+    } catch {
+      result.classList.add("ip-viewer__result_error");
+      result.textContent = "Ошибка: API не доступен";
 
-      return;
+      spinner.classList.add("ip-viewer__nospin");
     }
-
-    const json = await answer.json() as IpJSON;
-
-    result.classList.remove("ip-viewer__result_error");
-    result.textContent = json.ip;
-
-    spinner.classList.add("ip-viewer__nospin");
   });
 };
 
